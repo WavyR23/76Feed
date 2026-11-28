@@ -1,45 +1,45 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-28T07:39:26.323Z",
+  "fetchedAt": "2026-11-28T19:56:16.050Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "03.10.2026",
-      "score": 8
+      "title": "11.11.2025",
+      "score": 16
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
       "score": 1000
     },
     {
-      "title": "Build a Decoration in a Shelter in Free Cam (5)",
+      "title": "05.01.2026",
+      "score": 13
+    },
+    {
+      "title": "Collect any flavor of Nuka-Cola (5)",
       "score": 250
     },
     {
-      "title": "Eat a Plant-based Meal (10)",
+      "title": "25.11.2025",
+      "score": 16
+    },
+    {
+      "title": "Craft Ammo at a Workbench (50)",
       "score": 250
     },
     {
-      "title": "Harvest a Wild Plant or Fungi (12)",
-      "score": 250
+      "title": "25.11.2025",
+      "score": 16
     },
     {
-      "title": "Kill a Creature while in a Team (10)",
-      "score": 250
+      "title": "11.09.2026",
+      "score": 18
     },
     {
       "title": "16.08.2026",
       "score": 15
-    },
-    {
-      "title": "10.10.2026",
-      "score": 19
-    },
-    {
-      "title": "17.12.2025",
-      "score": 8
     }
   ],
   "weekly": [
