@@ -1,45 +1,45 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-29T07:16:17.607Z",
+  "fetchedAt": "2026-11-29T20:26:24.491Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "11.11.2025",
-      "score": 16
+      "title": "05.07.2026",
+      "score": 7
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
       "score": 1000
     },
     {
-      "title": "05.01.2026",
-      "score": 13
+      "title": "25.01.2024",
+      "score": 4
     },
     {
-      "title": "Collect any flavor of Nuka-Cola (5)",
+      "title": "Complete an Event or Activity while in a Team",
       "score": 250
     },
     {
-      "title": "25.11.2025",
-      "score": 16
-    },
-    {
-      "title": "Craft Ammo at a Workbench (50)",
+      "title": "Cripple enemy limbs (6)",
       "score": 250
-    },
-    {
-      "title": "25.11.2025",
-      "score": 16
-    },
-    {
-      "title": "11.09.2026",
-      "score": 18
     },
     {
       "title": "16.08.2026",
       "score": 15
+    },
+    {
+      "title": "10.10.2026",
+      "score": 19
+    },
+    {
+      "title": "Plant a Crop in a Workshop or C.A.M.P. (5)",
+      "score": 250
+    },
+    {
+      "title": "Use Photomode in your own C.A.M.P.",
+      "score": 250
     }
   ],
   "weekly": [
