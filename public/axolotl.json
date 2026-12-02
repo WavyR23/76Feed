@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-01T01:52:32.965Z",
+  "fetchedAt": "2026-12-02T02:08:16.870Z",
   "source": "https://nukaknights.com/en/",
   "axolotlOfTheMonth": {
-    "month": "November 2026",
-    "name": "Speckled Axolotl",
-    "start": "Start: 3rd Nov 2026 12:00",
-    "end": "End: 1st Dec 2026 11:59",
+    "month": "December 2026",
+    "name": "Stone Axolotl",
+    "start": "Start: 1st Dec 2026 12:00",
+    "end": "End: 5th Jan 2027 11:59",
     "timezone": "America/New_York",
     "description": [
-      "Only in November in the Forest & Cranberry Bog  Small Fish",
+      "Only in December in Ash Heap & Toxic Valley  Small Fish",
       "Axolotl & Map",
-      "100%",
-      "Only in November in the Forest & Cranberry Bog",
-      "100%",
+      "0%",
+      "Only in December in Ash Heap & Toxic Valley",
+      "0%",
       "Axolotl & Map",
-      "Datamining: PTS Atomic Shop Items \"World Pets\" Patch 72",
-      "30.11.2026"
+      "Atomic Shop Update 1st December 2026",
+      "01.12.2026"
     ]
   }
 }
