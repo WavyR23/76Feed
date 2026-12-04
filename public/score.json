@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-03T07:02:21.670Z",
+  "fetchedAt": "2026-12-04T07:51:14.792Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": "Plan: Solar armor left arm563 Gold Plan: Solar armor right arm563 Gold Plan: Solar armor left leg563 Gold Plan: Solar armor right leg563 Gold Plan: Solar armor chest piece750 Gold Plan: Plasma caster true long barrel113 Gold Plan: Plasma caster true capacitor150 Gold Plan: Floater freezer grenade113 Gold Plan: Super mutant tube1500 Gold Plan: Science chalkboards750 Gold Plan: Plasma cutter cryo blade150 Gold Plan: Plasma cutter flaming blade150 Gold Plan: Plasma cutter shock blade150 Gold Plan: Floater Tubes1500 Gold",
   "daily": [
     {
-      "title": "1ˢᵗ Collect Pre-War Money (10)",
+      "title": "1ˢᵗ Chew some Bubblegum",
       "score": 250
     },
     {
@@ -14,28 +14,20 @@
       "score": 1000
     },
     {
-      "title": "Collect any flavor of Nuka-Cola (5)",
+      "title": "11.09.2026",
+      "score": 18
+    },
+    {
+      "title": "26.10.2023",
+      "score": 10
+    },
+    {
+      "title": "26.10.2023",
+      "score": 10
+    },
+    {
+      "title": "Kill an Enemy with any Energy Weapon (8)",
       "score": 250
-    },
-    {
-      "title": "Drink Nuka-Cola (3)",
-      "score": 250
-    },
-    {
-      "title": "07.12.2024",
-      "score": 24
-    },
-    {
-      "title": "Kill a Mutant Hound (3)",
-      "score": 250
-    },
-    {
-      "title": "09.08.2026",
-      "score": 6
-    },
-    {
-      "title": "31.05.2024",
-      "score": 6
     },
     {
       "title": "19.01.2026",
@@ -101,7 +93,7 @@
     },
     {
       "title": "Th, 3rd Dec 2026 (12:00) - Mo, 7th Dec 2026 (12:00)",
-      "score": 4
+      "score": 5
     },
     {
       "title": "Th, 10th Dec 2026 (12:00) - Mo, 14th Dec 2026 (12:00)",
