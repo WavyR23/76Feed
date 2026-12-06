@@ -1,41 +1,41 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-06T07:23:14.278Z",
+  "fetchedAt": "2026-12-06T20:24:31.651Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": "Plan: Solar armor left arm563 Gold Plan: Solar armor right arm563 Gold Plan: Solar armor left leg563 Gold Plan: Solar armor right leg563 Gold Plan: Solar armor chest piece750 Gold Plan: Plasma caster true long barrel113 Gold Plan: Plasma caster true capacitor150 Gold Plan: Floater freezer grenade113 Gold Plan: Super mutant tube1500 Gold Plan: Science chalkboards750 Gold Plan: Plasma cutter cryo blade150 Gold Plan: Plasma cutter flaming blade150 Gold Plan: Plasma cutter shock blade150 Gold Plan: Floater Tubes1500 Gold",
   "daily": [
     {
-      "title": "1ˢᵗ Consume an Alcoholic Beverage (5)",
-      "score": 250
+      "title": "19.01.2026",
+      "score": 6
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
       "score": 1000
     },
     {
-      "title": "Collect Stimpaks or Chems (5)",
+      "title": "Complete a Daily Quest",
       "score": 250
     },
     {
-      "title": "30.12.2025",
-      "score": 14
-    },
-    {
-      "title": "07.07.2026",
-      "score": 4
-    },
-    {
-      "title": "Join a Team with another Player",
+      "title": "Craft a Grenade, Mine, or Thrown Weapon (5)",
       "score": 250
     },
     {
-      "title": "07.07.2026",
-      "score": 4
+      "title": "Cripple a Mirelurk's Limb (2)",
+      "score": 250
     },
     {
-      "title": "19.01.2026",
-      "score": 6
+      "title": "03.10.2026",
+      "score": 8
+    },
+    {
+      "title": "Kill a Mirelurk (5)",
+      "score": 250
+    },
+    {
+      "title": "Rank up a Perk Card",
+      "score": 250
     }
   ],
   "weekly": [
