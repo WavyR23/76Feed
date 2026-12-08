@@ -1,13 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T01:54:37.901Z",
+  "fetchedAt": "2026-12-08T18:10:47.371Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": "Plan: Solar armor left arm563 Gold Plan: Solar armor right arm563 Gold Plan: Solar armor left leg563 Gold Plan: Solar armor right leg563 Gold Plan: Solar armor chest piece750 Gold Plan: Plasma caster true long barrel113 Gold Plan: Plasma caster true capacitor150 Gold Plan: Floater freezer grenade113 Gold Plan: Super mutant tube1500 Gold Plan: Science chalkboards750 Gold Plan: Plasma cutter cryo blade150 Gold Plan: Plasma cutter flaming blade150 Gold Plan: Plasma cutter shock blade150 Gold Plan: Floater Tubes1500 Gold",
   "daily": [
     {
-      "title": "05.08.2026",
-      "score": 8
+      "title": "06.02.2026",
+      "score": 16
+    },
+    {
+      "title": "19.01.2026",
+      "score": 6
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
@@ -18,7 +22,7 @@
       "score": 8
     },
     {
-      "title": "Drink Tea",
+      "title": "Eat a Vegetable (10)",
       "score": 250
     },
     {
@@ -26,15 +30,15 @@
       "score": 8
     },
     {
-      "title": "Kill a Canine (5)",
+      "title": "Kill a Brahmin (2)",
       "score": 250
     },
     {
       "title": "09.08.2026",
-      "score": 7
+      "score": 5
     },
     {
-      "title": "Use Photomode in a Teammate's C.A.M.P.",
+      "title": "Plant a Crop in a Workshop or C.A.M.P. (5)",
       "score": 250
     }
   ],
@@ -52,44 +56,36 @@
       "score": 300
     },
     {
-      "title": "Build Anything in a Workshop or C.A.M.P. (25)",
+      "title": "Collect Ballistic Ammo (60)",
       "score": 1000
     },
     {
-      "title": "03.10.2026",
-      "score": 8
-    },
-    {
-      "title": "Collect any flavor of Nuka-Cola (20)",
+      "title": "Collect a Beer Bottle (30)",
       "score": 1000
     },
     {
-      "title": "Complete an Event or Activity (3)",
+      "title": "11.09.2026",
+      "score": 18
+    },
+    {
+      "title": "Craft any Chems (6)",
+      "score": 1000
+    },
+    {
+      "title": "Destroy a Robot (30)",
+      "score": 1000
+    },
+    {
+      "title": "09.08.2026",
+      "score": 5
+    },
+    {
+      "title": "Scrap a Pipe Gun (20)",
       "score": 1000
     },
     {
       "title": "19.01.2026",
       "score": 6
-    },
-    {
-      "title": "Drink Nuka-Cola (25)",
-      "score": 1000
-    },
-    {
-      "title": "30.12.2025",
-      "score": 4
-    },
-    {
-      "title": "03.04.2026",
-      "score": 5
-    },
-    {
-      "title": "14.02.2024",
-      "score": 8
-    },
-    {
-      "title": "Kill a Scorched (30)",
-      "score": 1000
     },
     {
       "title": "19.01.2026",
