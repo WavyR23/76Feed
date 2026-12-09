@@ -1,44 +1,44 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-09T03:41:50.117Z",
+  "fetchedAt": "2026-12-09T20:44:49.397Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
-  "weeklyTimeLeft": "Plan: Solar armor left arm563 Gold Plan: Solar armor right arm563 Gold Plan: Solar armor left leg563 Gold Plan: Solar armor right leg563 Gold Plan: Solar armor chest piece750 Gold Plan: Plasma caster true long barrel113 Gold Plan: Plasma caster true capacitor150 Gold Plan: Floater freezer grenade113 Gold Plan: Super mutant tube1500 Gold Plan: Science chalkboards750 Gold Plan: Plasma cutter cryo blade150 Gold Plan: Plasma cutter flaming blade150 Gold Plan: Plasma cutter shock blade150 Gold Plan: Floater Tubes1500 Gold",
+  "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "06.02.2026",
-      "score": 16
+      "title": "1ˢᵗ Collect Brain Fungus (5)",
+      "score": 250
     },
     {
-      "title": "19.01.2026",
-      "score": 6
+      "title": "05.01.2026",
+      "score": 13
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
       "score": 1000
     },
     {
-      "title": "03.10.2026",
-      "score": 8
-    },
-    {
-      "title": "Eat a Vegetable (10)",
+      "title": "Cook Brain Fungus Soup",
       "score": 250
     },
     {
-      "title": "03.10.2026",
-      "score": 8
-    },
-    {
-      "title": "Kill a Brahmin (2)",
+      "title": "Destroy a Robot (10)",
       "score": 250
     },
     {
-      "title": "09.08.2026",
-      "score": 5
+      "title": "Eat a Plant-based Meal (10)",
+      "score": 250
     },
     {
-      "title": "Plant a Crop in a Workshop or C.A.M.P. (5)",
+      "title": "03.04.2026",
+      "score": 8
+    },
+    {
+      "title": "Harvest a Wild Plant or Fungi (12)",
+      "score": 250
+    },
+    {
+      "title": "Kill a Human Enemy (10)",
       "score": 250
     }
   ],
@@ -90,6 +90,10 @@
     {
       "title": "19.01.2026",
       "score": 6
+    },
+    {
+      "title": "Th, 10th Dec 2026 (10:00)",
+      "score": 1
     },
     {
       "title": "Th, 10th Dec 2026 (12:00) - Mo, 14th Dec 2026 (12:00)",
