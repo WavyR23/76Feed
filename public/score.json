@@ -1,45 +1,49 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-10T14:21:45.770Z",
+  "fetchedAt": "2026-12-11T09:09:36.309Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
-  "weeklyTimeLeft": null,
+  "weeklyTimeLeft": "Offers from List 9ShowPlan: Asylum light750 Gold Plan: Crusader pistol2000 Gold Plan: Dynamite bundle150 Gold Plan: Meat bag stash box750 Gold Plan: Plasma caster aligned sniper barrel113 Gold Plan: Plasma caster calibrated capacitor150 Gold Plan: Plasma caster pulse capacitor150 Gold Plan: T-65 helm1238 Gold Plan: T-65 left arm750 Gold Plan: T-65 left leg750 Gold Plan: T-65 right arm750 Gold Plan: T-65 right leg750 Gold Plan: T-65 torso938 Gold Plan: Ghoul chair375 Gold Plan: Gorilla chair375 Gold Offers from List 10ShowPlan: Gauntlet188 Gold Plan: Gauss shotgun precise stock75 Gold Plan: Gauss shotgun vicious receiver150 Gold Plan: Gauss shotgun refined receiver150 Gold Plan: Gauss minigun triple barrel113 Gold Plan: Flare38 Gold Plan: Brotherhood recon pocketed armor limb188 Gold Plan: Brotherhood recon pocketed armor torso188 Gold Plan: Turbo-Fert fertilizer563 Gold Plan: Hellstorm missile launcher2000 Gold Plan: Unstoppable Monster1000 Gold Bauplan: Cowboy Chaps113 Gold Plan: Cowboy Duster113 Gold Bauplan: Cowboy Hat75 Gold Offers from List 11ShowPlan: Solar armor left arm563 Gold Plan: Solar armor right arm563 Gold Plan: Solar armor left leg563 Gold Plan: Solar armor right leg563 Gold Plan: Solar armor chest piece750 Gold Plan: Plasma caster true long barrel113 Gold Plan: Plasma caster true capacitor150 Gold Plan: Floater freezer grenade113 Gold Plan: Super mutant tube1500 Gold Plan: Science chalkboards750 Gold Plan: Plasma cutter cryo blade150 Gold Plan: Plasma cutter flaming blade150 Gold Plan: Plasma cutter shock blade150 Gold Plan: Floater Tubes1500 Gold",
   "daily": [
     {
-      "title": "1ˢᵗ Collect Brain Fungus (5)",
+      "title": "1ˢᵗ Collect Purified Water (5)",
       "score": 250
     },
     {
-      "title": "05.01.2026",
-      "score": 13
+      "title": "1ˢᵗ Collect a Toy (5)",
+      "score": 250
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
       "score": 1000
     },
     {
-      "title": "Cook Brain Fungus Soup",
+      "title": "Complete an Event or Activity",
       "score": 250
     },
     {
-      "title": "Destroy a Robot (10)",
+      "title": "Cook Poached Angler",
       "score": 250
     },
     {
-      "title": "Eat a Plant-based Meal (10)",
-      "score": 250
-    },
-    {
-      "title": "03.04.2026",
+      "title": "03.10.2026",
       "score": 8
     },
     {
-      "title": "Harvest a Wild Plant or Fungi (12)",
+      "title": "Kill a Feral Ghoul (10)",
       "score": 250
     },
     {
-      "title": "Kill a Human Enemy (10)",
-      "score": 250
+      "title": "03.01.2024",
+      "score": 6
+    },
+    {
+      "title": "09.04.2026",
+      "score": 4
+    },
+    {
+      "title": "21.03.2024",
+      "score": 7
     }
   ],
   "weekly": [
@@ -92,16 +96,16 @@
       "score": 6
     },
     {
-      "title": "Th, 10th Dec 2026 (10:00)",
-      "score": 1
-    },
-    {
       "title": "Th, 10th Dec 2026 (12:00) - Mo, 14th Dec 2026 (12:00)",
-      "score": 3
+      "score": 4
     },
     {
       "title": "Tu, 15th Dec 2026 (12:00) - Tu, 29th Dec 2026 (12:00)",
-      "score": 8
+      "score": 9
+    },
+    {
+      "title": "Th, 17th Dec 2026 (12:00) - Mo, 21st Dec 2026 (12:00)",
+      "score": 3
     }
   ]
 }
