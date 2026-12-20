@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-20T12:02:24.635Z",
+  "fetchedAt": "2026-12-20T17:14:46.783Z",
   "source": "https://nukaknights.com/en/",
   "dailyOps": {
     "since": null,
@@ -10,7 +10,7 @@
       "Decryption",
       "Mutation"
     ],
-    "location": "Vault 96",
-    "enemy": "Super Mutants"
+    "location": null,
+    "enemy": null
   }
 }
