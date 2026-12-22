@@ -1,41 +1,45 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-22T13:53:13.783Z",
+  "fetchedAt": "2026-12-22T22:58:55.819Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "08.04.2026",
-      "score": 37
+      "title": "31.05.2024",
+      "score": 6
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
       "score": 1000
     },
     {
-      "title": "Complete an Event or Activity with any Pet",
+      "title": "Collect a Blood pack (3)",
       "score": 250
     },
     {
-      "title": "Kill a Festive Scorched with any Pet (6)",
+      "title": "03.10.2026",
+      "score": 8
+    },
+    {
+      "title": "03.10.2026",
+      "score": 8
+    },
+    {
+      "title": "Kill a Festive Scorched (10)",
       "score": 250
     },
     {
-      "title": "05.04.2026",
-      "score": 6
+      "title": "11.11.2025",
+      "score": 16
     },
     {
-      "title": "Visit another Player's Shelter",
-      "score": 250
+      "title": "22.05.2023",
+      "score": 7
     },
     {
-      "title": "Eat a Cooked Meal (10)",
-      "score": 250
-    },
-    {
-      "title": "Use an Emote while your Pet is deployed",
-      "score": 250
+      "title": "14.12.2025",
+      "score": 11
     }
   ],
   "weekly": [
@@ -52,48 +56,48 @@
       "score": 300
     },
     {
-      "title": "Build a Decoration in a Workshop or C.A.M.P. (25)",
+      "title": "08.04.2026",
+      "score": 37
+    },
+    {
+      "title": "05.12.2026",
+      "score": 37
+    },
+    {
+      "title": "06.12.2026",
+      "score": 17
+    },
+    {
+      "title": "Collect Purified Water (25)",
       "score": 1000
-    },
-    {
-      "title": "05.01.2026",
-      "score": 13
-    },
-    {
-      "title": "25.01.2024",
-      "score": 4
-    },
-    {
-      "title": "17.12.2025",
-      "score": 8
     },
     {
       "title": "09.08.2026",
+      "score": 12
+    },
+    {
+      "title": "30.12.2025",
+      "score": 14
+    },
+    {
+      "title": "19.01.2026",
       "score": 6
     },
     {
-      "title": "Deal a Critical Hit to an Enemy using Automatic Weapons in VATS (30)",
+      "title": "08.04.2026",
+      "score": 37
+    },
+    {
+      "title": "Cripple a Ghoul's Leg (15)",
       "score": 1000
     },
     {
-      "title": "03.10.2026",
-      "score": 8
-    },
-    {
-      "title": "Explore Appalachia for 2 hours (2)",
-      "score": 1000
-    },
-    {
-      "title": "Travel on foot (KM) (25)",
+      "title": "Travel on foot (KM) (50)",
       "score": 1000
     },
     {
       "title": "Tu, 15th Dec 2026 (12:00) - Tu, 29th Dec 2026 (12:00)",
       "score": 15
-    },
-    {
-      "title": "Tu, 22nd Dec 2026 (12:00) - Tu, 22nd Dec 2026 (13:00)",
-      "score": 4
     },
     {
       "title": "Th, 24th Dec 2026 (12:00) - Mo, 28th Dec 2026 (12:00)",
