@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-25T13:36:45.451Z",
+  "fetchedAt": "2026-12-25T22:47:29.961Z",
   "source": "https://nukaknights.com/en/",
   "dailyOps": {
     "since": null,
@@ -10,7 +10,7 @@
       "Decryption",
       "Mutation"
     ],
-    "location": "Glassed Cavern",
-    "enemy": "Blood Eagles"
+    "location": "Vault 96",
+    "enemy": "Robots"
   }
 }

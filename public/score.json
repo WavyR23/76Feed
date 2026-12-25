@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-25T13:36:45.451Z",
+  "fetchedAt": "2026-12-25T22:47:29.961Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "1ˢᵗ Collect a Nuka-Cola Dark (2)",
+      "title": "1ˢᵗ Harvest Corn, Razorgrain, or a Tato Plant (12)",
       "score": 250
     },
     {
@@ -14,36 +14,32 @@
       "score": 1000
     },
     {
-      "title": "08.04.2026",
-      "score": 37
-    },
-    {
-      "title": "05.12.2026",
-      "score": 37
-    },
-    {
-      "title": "06.12.2026",
-      "score": 17
-    },
-    {
-      "title": "03.10.2026",
-      "score": 8
-    },
-    {
-      "title": "08.04.2026",
-      "score": 37
-    },
-    {
-      "title": "03.10.2026",
-      "score": 8
-    },
-    {
-      "title": "Kill a Festive Scorched while on a Team (10)",
+      "title": "Collect a Board Game",
       "score": 250
     },
     {
-      "title": "11.11.2025",
-      "score": 16
+      "title": "08.04.2026",
+      "score": 37
+    },
+    {
+      "title": "Kill a Festive Scorched (10)",
+      "score": 250
+    },
+    {
+      "title": "03.04.2026",
+      "score": 5
+    },
+    {
+      "title": "14.02.2024",
+      "score": 8
+    },
+    {
+      "title": "08.04.2026",
+      "score": 37
+    },
+    {
+      "title": "Travel on foot with any Pet (KM) (10)",
+      "score": 250
     }
   ],
   "weekly": [
