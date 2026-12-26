@@ -1,45 +1,41 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-26T12:53:25.782Z",
+  "fetchedAt": "2026-12-26T21:43:20.087Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "1ˢᵗ Harvest Corn, Razorgrain, or a Tato Plant (12)",
-      "score": 250
+      "title": "03.10.2026",
+      "score": 8
     },
     {
       "title": "Gold Star: Complete a Daily Challenge (6)",
       "score": 1000
     },
     {
-      "title": "Collect a Board Game",
+      "title": "Collect Ballistic Ammo (20)",
       "score": 250
     },
     {
-      "title": "08.04.2026",
-      "score": 37
-    },
-    {
-      "title": "Kill a Festive Scorched (10)",
+      "title": "Gain XP with your Pet (2500)",
       "score": 250
     },
     {
-      "title": "03.04.2026",
-      "score": 5
-    },
-    {
-      "title": "14.02.2024",
-      "score": 8
-    },
-    {
-      "title": "08.04.2026",
-      "score": 37
-    },
-    {
-      "title": "Travel on foot with any Pet (KM) (10)",
+      "title": "Heal your Pet (2)",
       "score": 250
+    },
+    {
+      "title": "22.09.2026",
+      "score": 12
+    },
+    {
+      "title": "11.11.2025",
+      "score": 16
+    },
+    {
+      "title": "19.01.2026",
+      "score": 6
     }
   ],
   "weekly": [
