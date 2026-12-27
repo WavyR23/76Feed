@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-27T13:03:53.422Z",
+  "fetchedAt": "2026-12-27T22:09:25.911Z",
   "source": "https://nukaknights.com/en/",
   "dailyOps": {
     "since": null,
@@ -10,7 +10,7 @@
       "Decryption",
       "Mutation"
     ],
-    "location": null,
-    "enemy": null
+    "location": "Community Center",
+    "enemy": "Super Mutants"
   }
 }
