@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-28T06:11:53.597Z",
+  "fetchedAt": "2026-12-28T16:32:20.148Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
@@ -97,11 +97,11 @@
     },
     {
       "title": "Tu, 15th Dec 2026 (12:00) - Tu, 29th Dec 2026 (12:00)",
-      "score": 15
+      "score": 16
     },
     {
       "title": "Th, 24th Dec 2026 (12:00) - Mo, 28th Dec 2026 (12:00)",
-      "score": 6
+      "score": 7
     }
   ]
 }
