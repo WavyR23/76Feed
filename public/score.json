@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-29T14:55:07.225Z",
+  "fetchedAt": "2026-12-29T23:29:47.413Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "1ˢᵗ Mod a Weapon (3)",
+      "title": "1ˢᵗ Drink Nuka-Orange (2)",
       "score": 250
     },
     {
@@ -14,24 +14,36 @@
       "score": 1000
     },
     {
-      "title": "11.09.2026",
-      "score": 18
+      "title": "Collect Deathclaw eggs",
+      "score": 250
     },
     {
-      "title": "09.08.2026",
+      "title": "Complete a Daily Quest",
+      "score": 250
+    },
+    {
+      "title": "30.12.2025",
+      "score": 4
+    },
+    {
+      "title": "03.04.2026",
+      "score": 5
+    },
+    {
+      "title": "14.02.2024",
       "score": 8
     },
     {
-      "title": "Harvest a Wild Plant or Fungi (12)",
+      "title": "14.12.2025",
+      "score": 11
+    },
+    {
+      "title": "Mod a piece of Armor (5)",
       "score": 250
     },
     {
-      "title": "Kill a Festive Scorched with any Pet (6)",
-      "score": 250
-    },
-    {
-      "title": "11.11.2025",
-      "score": 16
+      "title": "21.06.2025",
+      "score": 8
     },
     {
       "title": "19.01.2026",
@@ -52,48 +64,44 @@
       "score": 300
     },
     {
-      "title": "08.04.2026",
-      "score": 37
-    },
-    {
-      "title": "05.12.2026",
-      "score": 37
-    },
-    {
-      "title": "06.12.2026",
-      "score": 17
-    },
-    {
-      "title": "Collect Purified Water (25)",
+      "title": "Collect Brain Fungus (25)",
       "score": 1000
     },
     {
-      "title": "09.08.2026",
-      "score": 12
+      "title": "Craft Ballistic Ammo (65)",
+      "score": 1000
     },
     {
-      "title": "30.12.2025",
-      "score": 14
+      "title": "Craft a Throwable Weapon (20)",
+      "score": 1000
+    },
+    {
+      "title": "Have your Pet deal damage to an Enemy (600)",
+      "score": 1000
+    },
+    {
+      "title": "Kill a Chicken or Thrasher (25)",
+      "score": 1000
+    },
+    {
+      "title": "Plant a Crop in a Workshop or C.A.M.P. (25)",
+      "score": 1000
+    },
+    {
+      "title": "21.06.2025",
+      "score": 8
     },
     {
       "title": "19.01.2026",
       "score": 6
     },
     {
-      "title": "08.04.2026",
-      "score": 37
+      "title": "19.01.2026",
+      "score": 6
     },
     {
-      "title": "Cripple a Ghoul's Leg (15)",
+      "title": "Take a Picture of a Grafton Monster",
       "score": 1000
-    },
-    {
-      "title": "Travel on foot (KM) (50)",
-      "score": 1000
-    },
-    {
-      "title": "Tu, 15th Dec 2026 (12:00) - Tu, 29th Dec 2026 (12:00)",
-      "score": 16
     },
     {
       "title": "Th, 31st Dec 2026 (12:00) - Mo, 4th Jan 2027 (12:00)",

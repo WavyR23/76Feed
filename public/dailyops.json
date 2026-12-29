@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-29T14:55:07.225Z",
+  "fetchedAt": "2026-12-29T23:29:47.413Z",
   "source": "https://nukaknights.com/en/",
   "dailyOps": {
     "since": null,
@@ -10,7 +10,7 @@
       "Decryption",
       "Mutation"
     ],
-    "location": "The Burning Mine",
-    "enemy": "Robots"
+    "location": "Vault 94",
+    "enemy": "Blood Eagles"
   }
 }
