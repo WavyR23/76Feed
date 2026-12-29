@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-28T16:32:20.148Z",
+  "fetchedAt": "2026-12-29T01:47:52.739Z",
   "source": "https://nukaknights.com/en/",
   "dailyOps": {
     "since": null,
@@ -10,7 +10,7 @@
       "Decryption",
       "Mutation"
     ],
-    "location": "Community Center",
-    "enemy": "Super Mutants"
+    "location": "The Burning Mine",
+    "enemy": "Robots"
   }
 }
