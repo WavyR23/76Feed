@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-30T14:10:07.372Z",
+  "fetchedAt": "2026-12-30T23:32:56.985Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "1ˢᵗ Drink Nuka-Orange (2)",
+      "title": "1ˢᵗ Chew some Bubblegum",
       "score": 250
     },
     {
@@ -14,40 +14,28 @@
       "score": 1000
     },
     {
-      "title": "Collect Deathclaw eggs",
+      "title": "Collect a Nuka-Grape (2)",
       "score": 250
     },
     {
-      "title": "Complete a Daily Quest",
-      "score": 250
-    },
-    {
-      "title": "30.12.2025",
-      "score": 4
-    },
-    {
-      "title": "03.04.2026",
+      "title": "05.04.2026",
       "score": 5
     },
     {
-      "title": "14.02.2024",
-      "score": 8
-    },
-    {
-      "title": "14.12.2025",
-      "score": 11
-    },
-    {
-      "title": "Mod a piece of Armor (5)",
+      "title": "Drink Nuka-Grape (2)",
       "score": 250
     },
     {
-      "title": "21.06.2025",
-      "score": 8
+      "title": "08.04.2026",
+      "score": 37
     },
     {
-      "title": "19.01.2026",
-      "score": 6
+      "title": "07.12.2024",
+      "score": 24
+    },
+    {
+      "title": "11.11.2025",
+      "score": 16
     }
   ],
   "weekly": [
@@ -106,6 +94,10 @@
     {
       "title": "Th, 31st Dec 2026 (12:00) - Mo, 4th Jan 2027 (12:00)",
       "score": 4
+    },
+    {
+      "title": "Tu, 5th Jan 2027 (12:00) - Tu, 12th Jan 2027 (12:00)",
+      "score": 3
     }
   ]
 }
