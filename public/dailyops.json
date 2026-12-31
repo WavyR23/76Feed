@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-31T14:23:19.898Z",
+  "fetchedAt": "2026-12-31T23:29:35.284Z",
   "source": "https://nukaknights.com/en/",
   "dailyOps": {
     "since": null,
@@ -10,7 +10,7 @@
       "Decryption",
       "Mutation"
     ],
-    "location": "Valley Galeria",
-    "enemy": "Robots"
+    "location": null,
+    "enemy": null
   }
 }
