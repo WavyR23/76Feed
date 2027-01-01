@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "fetchedAt": "2027-01-01T06:42:44.276Z",
+  "fetchedAt": "2027-01-01T19:45:53.445Z",
   "source": "https://nukaknights.com/en/",
   "dailyTimeLeft": null,
   "weeklyTimeLeft": null,
   "daily": [
     {
-      "title": "1ˢᵗ Eat a Cooked Meal in a Teammate's C.A.M.P. (5)",
+      "title": "1ˢᵗ Build a Turret or Trap in a Workshop or C.A.M.P. (3)",
       "score": 250
     },
     {
@@ -14,27 +14,31 @@
       "score": 1000
     },
     {
-      "title": "22.09.2026",
-      "score": 12
-    },
-    {
-      "title": "22.09.2026",
-      "score": 12
-    },
-    {
-      "title": "22.09.2026",
-      "score": 12
-    },
-    {
-      "title": "09.08.2026",
-      "score": 6
-    },
-    {
-      "title": "Use Photomode in a Teammate's C.A.M.P.",
+      "title": "Collect Sugar or Spices (5)",
       "score": 250
     },
     {
-      "title": "Use an Emote while your Pet is deployed",
+      "title": "21.04.2026",
+      "score": 7
+    },
+    {
+      "title": "17.12.2025",
+      "score": 8
+    },
+    {
+      "title": "Cook Chicken Noodle Soup",
+      "score": 250
+    },
+    {
+      "title": "Drink Nuka-Twist (2)",
+      "score": 250
+    },
+    {
+      "title": "Have your Pet kill an Enemy (5)",
+      "score": 250
+    },
+    {
+      "title": "Kill a Chicken or Thrasher (5)",
       "score": 250
     }
   ],
